@@ -5,21 +5,21 @@
 class Pockethost < Formula
   desc "PocketHost, PocketBase hosting, built on PocketOne"
   homepage "https://pockethost.io"
-  version "5.0.0-alpha.15"
+  version "5.0.0-alpha.16"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.15/pockethost_5.0.0-alpha.15_darwin_amd64.zip"
-      sha256 "eb29c02bdb524ddd17f0a07e8378c4721d3044943ab689d848809ade882ce2dd"
+      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.16/pockethost_5.0.0-alpha.16_darwin_amd64.zip"
+      sha256 "ef5b54ab2f505f2a99bb3ce4e57a3d60493f844419e9c2684d618ec96710f131"
 
       define_method(:install) do
         bin.install "pockethost"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.15/pockethost_5.0.0-alpha.15_darwin_arm64.zip"
-      sha256 "d8fc8175eef6dc71cfc2490ec9225c45f295e67784e1e92b68557c832fabb767"
+      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.16/pockethost_5.0.0-alpha.16_darwin_arm64.zip"
+      sha256 "0c928b92f7840cb70853850e17bc4e81cc32b501c14c6b13401ef4aead2c482c"
 
       define_method(:install) do
         bin.install "pockethost"
@@ -29,15 +29,15 @@ class Pockethost < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.15/pockethost_5.0.0-alpha.15_linux_amd64.zip"
-      sha256 "439af9707135552ca8ff0a38304ec404b9946bc2cab0af6e9719cee4cb0e5340"
+      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.16/pockethost_5.0.0-alpha.16_linux_amd64.zip"
+      sha256 "3e689930fa5b6d0378fefb73de205debe313696ee981478230908cb0ef49b797"
       define_method(:install) do
         bin.install "pockethost"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.15/pockethost_5.0.0-alpha.15_linux_arm64.zip"
-      sha256 "d278b827effc4ac00d633e20d0a967568a9aca5cfcc6a6435081fecf2b3b9943"
+      url "https://github.com/pockethost/pockethost/releases/download/v5.0.0-alpha.16/pockethost_5.0.0-alpha.16_linux_arm64.zip"
+      sha256 "7ce0d92799612fbf2b9ecbda5bbc95570af9526721046a26511c8aa7c20419f2"
       define_method(:install) do
         bin.install "pockethost"
       end
